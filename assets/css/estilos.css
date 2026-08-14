@@ -1,0 +1,248 @@
+/* Variables de color*/
+:root {
+  --color-primario:   #003f6b;
+  --color-acento:     #00b4d8;
+  --color-claro:      #90e0ef;
+  --color-fondo:      #f5f9fc;
+  --color-exito:      #198754;
+  --color-peligro:    #dc3545;
+  --color-texto:      #1a1a2e;
+}
+
+/* Layout general */
+body {
+  background-color: var(--color-fondo);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--color-texto);
+}
+
+main { flex: 1; }
+
+/*NAVBAR*/
+.navbar {
+  background: linear-gradient(135deg, #003f6b 0%, #005f99 100%) !important;
+  box-shadow: 0 2px 12px rgba(0,63,107,0.25);
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #ffffff !important;
+}
+
+.navbar-brand i {
+  color: var(--color-acento);
+}
+
+.nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-acento) !important;
+}
+
+.navbar .btn-light {
+  background-color: var(--color-acento);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+}
+
+.navbar .btn-light:hover {
+  background-color: var(--color-claro);
+  color: var(--color-primario);
+}
+
+/*BOTONES*/
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: var(--color-primario);
+  border-color: var(--color-primario);
+}
+
+.btn-primary:hover {
+  background-color: #005f99;
+  border-color: #005f99;
+}
+
+.btn-info {
+  background-color: var(--color-acento);
+  border-color: var(--color-acento);
+  color: #fff;
+}
+
+.btn-info:hover {
+  background-color: #0096b7;
+  border-color: #0096b7;
+  color: #fff;
+}
+
+/*TARJETAS GENERALES*/
+.card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,63,107,0.08);
+}
+
+.card-header {
+  border-radius: 14px 14px 0 0 !important;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.card-header.bg-primary {
+  background: linear-gradient(135deg, #003f6b, #005f99) !important;
+}
+
+/*TARJETAS ESTADISTICAS*/
+.card-estadistica {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 2px 14px rgba(0,63,107,0.10);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-estadistica:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,63,107,0.16);
+}
+
+.card-estadistica .icono {
+  font-size: 2.6rem;
+  opacity: 0.9;
+}
+
+/*TABLAS*/
+.table thead th {
+  background: linear-gradient(135deg, #003f6b, #005f99);
+  color: white;
+  border: none;
+  font-weight: 500;
+  padding: 12px 16px;
+}
+
+.table tbody tr {
+  transition: background-color 0.15s;
+}
+
+.table tbody tr:hover {
+  background-color: #e8f4fb;
+}
+
+.table tbody td {
+  padding: 11px 16px;
+  vertical-align: middle;
+}
+
+/*BADGES DE ESTADO*/
+.badge-pendiente  { background-color: #ffc107; color: #000; padding: 5px 10px; border-radius: 20px; font-size: 0.78rem; }
+.badge-confirmada { background-color: #198754; color: #fff; padding: 5px 10px; border-radius: 20px; font-size: 0.78rem; }
+.badge-cancelada  { background-color: #dc3545; color: #fff; padding: 5px 10px; border-radius: 20px; font-size: 0.78rem; }
+.badge-completada { background-color: #6c757d; color: #fff; padding: 5px 10px; border-radius: 20px; font-size: 0.78rem; }
+
+/*FORMULARIOS*/
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-acento);
+  box-shadow: 0 0 0 0.2rem rgba(0,180,216,0.20);
+}
+
+/*LOGIN Y REGISTRO*/
+.card-auth {
+  max-width: 440px;
+  margin: 50px auto;
+  border-radius: 18px;
+  box-shadow: 0 6px 30px rgba(0,63,107,0.15);
+}
+
+.card-auth .card-header {
+  background: linear-gradient(135deg, #003f6b, #00b4d8) !important;
+  color: white;
+  text-align: center;
+  padding: 2rem 1.5rem 1.5rem;
+  border-radius: 18px 18px 0 0 !important;
+}
+
+.card-auth .card-header i {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #90e0ef;
+}
+
+.card-auth .card-header h4 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/*ACCESOS RAPIDOS*/
+.card.text-decoration-none {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: var(--color-texto) !important;
+}
+
+.card.text-decoration-none:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,63,107,0.14);
+  color: var(--color-primario) !important;
+}
+
+/*ALERTAS*/
+.alert {
+  border-radius: 10px;
+  border: none;
+  font-weight: 500;
+}
+
+/*FOOTER*/
+.footer {
+  background: linear-gradient(135deg, #003f6b 0%, #005f99 100%) !important;
+  font-size: 0.85rem;
+}
+
+/*SLOTS DE HORARIO*/
+.slot-horario {
+  display: inline-block;
+}
+
+.slot-horario input[type="radio"] {
+  display: none;
+}
+
+.slot-horario label {
+  cursor: pointer;
+  padding: 8px 16px;
+  border: 2px solid var(--color-acento);
+  border-radius: 30px;
+  color: var(--color-acento);
+  font-weight: 600;
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.slot-horario input[type="radio"]:checked + label {
+  background-color: var(--color-acento);
+  color: #fff;
+}
+
+.slot-horario label:hover {
+  background-color: #e8f8fc;
+}
+
+/*RESPONSIVE*/
+@media (max-width: 768px) {
+  .table-responsive { font-size: 0.85rem; }
+  .card-estadistica .icono { font-size: 2rem; }
+}
